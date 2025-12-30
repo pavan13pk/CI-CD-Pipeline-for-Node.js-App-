@@ -1,0 +1,5 @@
+{
+  "name": "NodeFlow CI/CD Architect",
+  "description": "A powerful, interactive dashboard for designing and visualizing Node.js CI/CD pipelines using GitHub Actions, featuring automated semantic versioning, Slack notifications, and AI-driven optimizations.",
+  "requestFramePermissions": []
+}
